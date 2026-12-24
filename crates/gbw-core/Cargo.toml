@@ -1,0 +1,16 @@
+[package]
+name = "gbw-core"
+description = "UI-independent application core of Gamer Boost Win"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+gbw-domain.workspace = true
+gbw-platform.workspace = true
+
+[lints]
+workspace = true
